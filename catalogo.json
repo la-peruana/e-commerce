@@ -1,5 +1,5 @@
 {
- "fecha": "20/11/2026 01:49 p. m.",
+ "fecha": "4/12/2026 12:59 p. m.",
  "lista": [
   {
    "categoria": "Panadería",
@@ -754,7 +754,7 @@
   {
    "categoria": "Fiambrería",
    "producto": "Jamón cocido Lario feteado",
-   "precio": 13017,
+   "precio": 13668,
    "unidad": "x 500 grs",
    "descripcion": "",
    "foto": "jamón-cocido-Lario.jpg",
@@ -784,7 +784,7 @@
   {
    "categoria": "Carnicería",
    "producto": "Milanesas de pollo",
-   "precio": 16900,
+   "precio": 14400,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "milanesas-pollo.jpg",
@@ -854,7 +854,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Zanahorias",
-   "precio": 2000,
+   "precio": 2200,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "",
@@ -874,7 +874,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Manzanas rojas",
-   "precio": 6500,
+   "precio": 7000,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "",
@@ -904,7 +904,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Cebolla",
-   "precio": 1588,
+   "precio": 1500,
    "unidad": "x 1kg",
    "descripcion": "",
    "foto": "cebolla.jpg",
@@ -914,7 +914,7 @@
   {
    "categoria": "Verdulería",
    "producto": "limón",
-   "precio": 4500,
+   "precio": 4235,
    "unidad": "x 1kg",
    "descripcion": "",
    "foto": "limón.jpg",
@@ -1034,7 +1034,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Coca-Cola 2.5L",
-   "precio": 6880,
+   "precio": 7000,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "coca-cola-25.jpg",
@@ -1124,7 +1124,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Pritty limon 2.25L",
-   "precio": 2775,
+   "precio": 2880,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "pritty.jpg",
@@ -1204,7 +1204,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Vino Santa Julia chenin dulce",
-   "precio": 9288,
+   "precio": 9484,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "santa-julia-chenin.jpg",
@@ -1314,7 +1314,7 @@
   {
    "categoria": "Kiosco",
    "producto": "CHICLES BELDENT 10G",
-   "precio": 870,
+   "precio": 1076,
    "unidad": "",
    "descripcion": "",
    "foto": "Chicle-Beldent.jpg",
@@ -1384,7 +1384,7 @@
   {
    "categoria": "Kiosco",
    "producto": "JUGO EN POLVO CLIGHT 7,5G",
-   "precio": 388,
+   "precio": 589,
    "unidad": "",
    "descripcion": "",
    "foto": "Jugo-clight.jpg",
@@ -1394,7 +1394,7 @@
   {
    "categoria": "Kiosco",
    "producto": "JUGO EN POLVO TANG 15G",
-   "precio": 380,
+   "precio": 559,
    "unidad": "",
    "descripcion": "",
    "foto": "Jugo-tang.jpg",
@@ -1424,7 +1424,7 @@
   {
    "categoria": "Kiosco",
    "producto": "CARAMELOS HALLS MENTA",
-   "precio": 774,
+   "precio": 965,
    "unidad": "",
    "descripcion": "",
    "foto": "halls-variedad.jpg",
@@ -1434,7 +1434,7 @@
   {
    "categoria": "Kiosco",
    "producto": "CARAMELOS HALLS MENTHOL",
-   "precio": 774,
+   "precio": 965,
    "unidad": "",
    "descripcion": "",
    "foto": "halls-variedad.jpg",
@@ -1474,7 +1474,7 @@
   {
    "categoria": "Kiosco",
    "producto": "MANTECOL LINGOTE",
-   "precio": 15730,
+   "precio": 16868,
    "unidad": "X 500 GR",
    "descripcion": "",
    "foto": "Mantecol.jpg",
@@ -1514,7 +1514,7 @@
   {
    "categoria": "Limpieza",
    "producto": "Ala liq. Ecolavado DP x 800 ml",
-   "precio": 3596,
+   "precio": 3334,
    "unidad": "",
    "descripcion": "",
    "foto": "ala-liquido.jpg",
@@ -1544,7 +1544,7 @@
   {
    "categoria": "Limpieza",
    "producto": "Cif detergente Bioactive Lima x 500ml",
-   "precio": 4206,
+   "precio": 3318,
    "unidad": "",
    "descripcion": "",
    "foto": "cif-deterg-500-lima.jpg",
@@ -1554,7 +1554,7 @@
   {
    "categoria": "Limpieza",
    "producto": "Cif detergente Bioactive Limón x 300ml",
-   "precio": 2621,
+   "precio": 2359,
    "unidad": "",
    "descripcion": "",
    "foto": "cif-deterg-300-limon.jpg",
@@ -1564,7 +1564,7 @@
   {
    "categoria": "Limpieza",
    "producto": "Granby Liquido Limón x 800ml",
-   "precio": 3064,
+   "precio": 2604,
    "unidad": "",
    "descripcion": "",
    "foto": "granby-liq-limon.jpg",
