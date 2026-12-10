@@ -1,5 +1,5 @@
 {
- "fecha": "4/12/2026 12:59 p. m.",
+ "fecha": "10/12/2026 03:02 p. m.",
  "lista": [
   {
    "categoria": "Panadería",
@@ -784,7 +784,7 @@
   {
    "categoria": "Carnicería",
    "producto": "Milanesas de pollo",
-   "precio": 14400,
+   "precio": 16900,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "milanesas-pollo.jpg",
@@ -864,7 +864,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Tomate",
-   "precio": 7800,
+   "precio": 5400,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "tomate-redondo.jpg",
@@ -1024,7 +1024,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Coca-Cola 1.5L",
-   "precio": 4980,
+   "precio": 5730,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "coca-cola-15.jpg",
@@ -1184,7 +1184,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Cerveza lata Quilmes 473cc",
-   "precio": 2760,
+   "precio": 2420,
    "unidad": "por lata",
    "descripcion": "",
    "foto": "lata-quilmes.jpg",
@@ -1194,7 +1194,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Cerveza lata Budweiser 473cc",
-   "precio": 2300,
+   "precio": 2400,
    "unidad": "por lata",
    "descripcion": "",
    "foto": "cerveza-lata-budweiser.png",
