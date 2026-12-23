@@ -1,10 +1,10 @@
 {
- "fecha": "10/12/2026 03:02 p. m.",
+ "fecha": "23/12/2026 07:16 a. m.",
  "lista": [
   {
    "categoria": "Panadería",
    "producto": "Facturas con crema",
-   "precio": 2737,
+   "precio": 2819,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "facturas-crema.jpg",
@@ -14,7 +14,7 @@
   {
    "categoria": "Panadería",
    "producto": "Facturas con crema y membrillo",
-   "precio": 3284,
+   "precio": 3382,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "facturas-crema-membrillo.jpg",
@@ -24,7 +24,7 @@
   {
    "categoria": "Panadería",
    "producto": "Facturas con crema y dulce de leche",
-   "precio": 3284,
+   "precio": 3382,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "facturas-crema-ddl.jpg",
@@ -34,7 +34,7 @@
   {
    "categoria": "Panadería",
    "producto": "Medialunas con dulce de leche",
-   "precio": 3079,
+   "precio": 3171,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "medialuna-ddl.jpg",
@@ -44,7 +44,7 @@
   {
    "categoria": "Panadería",
    "producto": "Medialunas dulces",
-   "precio": 2326,
+   "precio": 2396,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "medialuna-dulce.jpg",
@@ -54,7 +54,7 @@
   {
    "categoria": "Panadería",
    "producto": "Vigilantes de batata",
-   "precio": 3147,
+   "precio": 3242,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "galleta-comun.jpg",
@@ -64,7 +64,7 @@
   {
    "categoria": "Panadería",
    "producto": "Vigilantes de membrillo",
-   "precio": 2901,
+   "precio": 2988,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "vigilantes-membrillo.jpg",
@@ -74,7 +74,7 @@
   {
    "categoria": "Panadería",
    "producto": "Bollitos con crema",
-   "precio": 2600,
+   "precio": 2678,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "bollitos-crema.jpg",
@@ -84,7 +84,7 @@
   {
    "categoria": "Panadería",
    "producto": "Bollitos con dulce de leche",
-   "precio": 2463,
+   "precio": 2537,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "bollitos-ddl.jpg",
@@ -94,7 +94,7 @@
   {
    "categoria": "Panadería",
    "producto": "Empanaditas de dulce de leche",
-   "precio": 1779,
+   "precio": 1832,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "empanaditas-ddl.jpg",
@@ -104,7 +104,7 @@
   {
    "categoria": "Panadería",
    "producto": "Pirulines",
-   "precio": 2737,
+   "precio": 2819,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "pirulines.jpg",
@@ -114,7 +114,7 @@
   {
    "categoria": "Panadería",
    "producto": "Borrachitos",
-   "precio": 2463,
+   "precio": 2537,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "borrachitos.jpg",
@@ -134,7 +134,7 @@
   {
    "categoria": "Panadería",
    "producto": "Especiales",
-   "precio": 2969,
+   "precio": 3058,
    "unidad": "250 grs.",
    "descripcion": "",
    "foto": "especiales.jpg",
@@ -144,7 +144,7 @@
   {
    "categoria": "Panadería",
    "producto": "Pan frances",
-   "precio": 930,
+   "precio": 958,
    "unidad": "250 grs.",
    "descripcion": "",
    "foto": "pan-frances.jpg",
@@ -154,7 +154,7 @@
   {
    "categoria": "Panadería",
    "producto": "Pan Rondín",
-   "precio": 899,
+   "precio": 926,
    "unidad": "250 grs.",
    "descripcion": "",
    "foto": "pan-rondin.jpg",
@@ -184,7 +184,7 @@
   {
    "categoria": "Panadería",
    "producto": "Suizos",
-   "precio": 4171,
+   "precio": 4296,
    "unidad": "250 grs.",
    "descripcion": "",
    "foto": "suizos.jpg",
@@ -194,7 +194,7 @@
   {
    "categoria": "Panadería",
    "producto": "Medialunas saladas grandes",
-   "precio": 4124,
+   "precio": 4248,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "medialuna-salada-grande.jpg",
@@ -204,7 +204,7 @@
   {
    "categoria": "Panadería",
    "producto": "Medialunas saladas chicas",
-   "precio": 5057,
+   "precio": 5209,
    "unidad": "x 3 uni",
    "descripcion": "",
    "foto": "medialuna-salada-chica.jpg",
@@ -764,7 +764,7 @@
   {
    "categoria": "Fiambrería",
    "producto": "Mortadela Paladini",
-   "precio": 5556,
+   "precio": 6082,
    "unidad": "x 300 grs",
    "descripcion": "",
    "foto": "mortadela-Paladini.jpg",
@@ -804,7 +804,7 @@
   {
    "categoria": "Carnicería",
    "producto": "Costeletas de cerdo",
-   "precio": 9888,
+   "precio": 8900,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "costeletas-cerdo.jpg",
@@ -854,7 +854,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Zanahorias",
-   "precio": 2200,
+   "precio": 2842,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "",
@@ -864,7 +864,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Tomate",
-   "precio": 5400,
+   "precio": 7875,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "tomate-redondo.jpg",
@@ -884,7 +884,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Bananas",
-   "precio": 4547,
+   "precio": 4737,
    "unidad": "por kg",
    "descripcion": "",
    "foto": "banana-ecuador.jpg",
@@ -904,7 +904,7 @@
   {
    "categoria": "Verdulería",
    "producto": "Cebolla",
-   "precio": 1500,
+   "precio": 1234,
    "unidad": "x 1kg",
    "descripcion": "",
    "foto": "cebolla.jpg",
@@ -984,7 +984,7 @@
   {
    "categoria": "Almacén",
    "producto": "Aceite Natura 900 ml",
-   "precio": 5812,
+   "precio": 5487,
    "unidad": "900 ml",
    "descripcion": "",
    "foto": "aceite-natura.jpg",
@@ -1004,7 +1004,7 @@
   {
    "categoria": "Almacén",
    "producto": "Celusal fina 500 grs",
-   "precio": 1840,
+   "precio": 1927,
    "unidad": "x 500 grs",
    "descripcion": "",
    "foto": "celusal-fina.jpg",
@@ -1024,7 +1024,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Coca-Cola 1.5L",
-   "precio": 5730,
+   "precio": 5160,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "coca-cola-15.jpg",
@@ -1134,7 +1134,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Pepsi 3L",
-   "precio": 4335,
+   "precio": 4384,
    "unidad": "por botella",
    "descripcion": "",
    "foto": "pepsi-3.jpg",
@@ -1174,7 +1174,7 @@
   {
    "categoria": "Bebidas",
    "producto": "Cerveza botella Corona 330cc",
-   "precio": 4340,
+   "precio": 4262,
    "unidad": "",
    "descripcion": "",
    "foto": "cerveza-corona.jpg",
@@ -1384,7 +1384,7 @@
   {
    "categoria": "Kiosco",
    "producto": "JUGO EN POLVO CLIGHT 7,5G",
-   "precio": 589,
+   "precio": 772,
    "unidad": "",
    "descripcion": "",
    "foto": "Jugo-clight.jpg",
@@ -1394,7 +1394,7 @@
   {
    "categoria": "Kiosco",
    "producto": "JUGO EN POLVO TANG 15G",
-   "precio": 559,
+   "precio": 745,
    "unidad": "",
    "descripcion": "",
    "foto": "Jugo-tang.jpg",
@@ -1784,7 +1784,7 @@
   {
    "categoria": "Café - Combos",
    "producto": "1 cafe cortado + 2 medialunes marplatenses",
-   "precio": 7700,
+   "precio": 6300,
    "unidad": "",
    "descripcion": "",
    "foto": "",
